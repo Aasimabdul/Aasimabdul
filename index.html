@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="description" content="Explore open-source Android apps, desktop tools and web prototypes by Sim (Aasimabdul), focused on useful features, privacy and practical design.">
+  <meta name="keywords" content="Aasimabdul, Sim, open source Android apps, Kotlin, offline apps, media player, document reader, file sharing, Linux, Windows">
+  <meta name="author" content="Sim">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sim Builds — Open-source apps & experiments">
+  <meta property="og:description" content="Browse Android apps, desktop tools and web prototypes built by Sim.">
+  <meta property="og:url" content="https://aasimabdul.github.io/">
+  <meta name="twitter:card" content="summary">
+  <title>Sim Builds — Open-source apps & experiments</title>
+  <link rel="canonical" href="https://aasimabdul.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#080d17;--panel:#0e1625;--panel2:#111c2d;--text:#edf4ff;--muted:#9aabc2;--line:#233149;--cyan:#61e6e0;--blue:#85a9ff;--green:#a7efc1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#17314b 0,transparent 40%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.navlinks a:hover,.textlink:hover{color:var(--cyan)}
+    .hero{padding:82px 0 56px;max-width:830px}.eyebrow{font:500 .75rem 'DM Mono',monospace;color:var(--cyan);text-transform:uppercase;letter-spacing:.17em}.hero h1{font-size:clamp(2.6rem,7vw,5.5rem);line-height:1.04;letter-spacing:-.07em;margin:18px 0}.hero h1 em{font-style:normal;color:var(--cyan)}.hero p{max-width:650px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:11px 16px;font-weight:700;font-size:.9rem}.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#08131a}.btn:hover{transform:translateY(-1px)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 64px}.stat{border:1px solid var(--line);background:#0b1320cc;padding:17px;border-radius:13px}.stat strong{display:block;font-size:1.5rem;letter-spacing:-.04em}.stat span{font-size:.83rem;color:var(--muted)}
+    .sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.sectionhead h2{font-size:1.8rem;letter-spacing:-.05em;margin:4px 0}.sectionhead p{margin:0;color:var(--muted);font-size:.92rem}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 22px}.search{flex:1;min-width:220px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit}.filter{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer}.filter[aria-pressed=true]{color:var(--cyan);border-color:#397d84;background:#10242d}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{display:flex;flex-direction:column;min-height:245px;padding:20px;background:linear-gradient(150deg,#111c2d,#0b1320);border:1px solid var(--line);border-radius:15px;transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-3px);border-color:#4a8c99}.cardtop{display:flex;align-items:center;justify-content:space-between;gap:10px}.glyph{width:42px;height:42px;display:grid;place-items:center;border:1px solid #294457;border-radius:12px;background:#102632;color:var(--cyan);font:500 1.1rem 'DM Mono',monospace}.tag{font:500 .67rem 'DM Mono',monospace;color:var(--green);border:1px solid #254b42;border-radius:100px;padding:4px 8px}.card h3{margin:16px 0 6px;font-size:1.12rem;letter-spacing:-.03em}.card p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.65}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:18px;font: .72rem 'DM Mono',monospace;color:#8194ae}.textlink{color:var(--cyan);font-weight:700;font:500 .78rem 'DM Mono',monospace}.empty{display:none;color:var(--muted);padding:28px;border:1px dashed var(--line);border-radius:12px}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:62px 0}.principle{padding:20px;border-top:1px solid var(--cyan);background:#0b1320a8}.principle h3{margin:0 0 6px}.principle p{margin:0;color:var(--muted);font-size:.88rem}.about{border:1px solid var(--line);border-radius:16px;padding:28px;background:linear-gradient(120deg,#111c2d,#0b1320);margin-bottom:56px}.about p{color:var(--muted);max-width:780px}.footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}.footer a{color:var(--cyan)}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:60px}.principles{grid-template-columns:1fr}}@media(max-width:560px){.wrap{width:min(100% - 28px,1120px)}.navlinks{gap:12px;font-size:.8rem}.nav{padding:18px 0}.hero{padding:48px 0 34px}.stats{margin-bottom:46px}.grid{grid-template-columns:1fr}.card{min-height:215px}.sectionhead{display:block}.sectionhead p{margin-top:5px}.stat{padding:12px}.stat strong{font-size:1.25rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Sim Builds home">sim<span>.</span>builds</a>
+      <div class="navlinks"><a href="#projects">Projects</a><a href="#principles">Approach</a><a href="https://github.com/Aasimabdul">GitHub ↗</a></div>
+    </nav>
+    <section class="hero">
+      <div class="eyebrow">Independent developer · Open source</div>
+      <h1>Small ideas.<br><em>Useful software.</em></h1>
+      <p>I'm Sim. I build Android apps, desktop tools and web experiments with a focus on practical features, clean interfaces and honest project status. Explore what’s available, what’s still experimental, and the code behind each project.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore projects ↓</a><a class="btn" href="https://github.com/Aasimabdul">View GitHub ↗</a></div>
+    </section>
+    <div class="stats" aria-label="Portfolio summary">
+      <div class="stat"><strong>17</strong><span>Projects & experiments</span></div>
+      <div class="stat"><strong>Android + desktop</strong><span>Apps, tools and prototypes</span></div>
+      <div class="stat"><strong>Open source</strong><span>Code and feedback welcome</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="projects">
+      <div class="sectionhead"><div><div class="eyebrow">Project directory</div><h2>Find your next tool.</h2></div><p>Search by name, purpose or platform.</p></div>
+      <div class="toolbar" role="search">
+        <input class="search" id="search" type="search" placeholder="Search projects…" aria-label="Search projects">
+        <button class="filter" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="Android" aria-pressed="false">Android</button><button class="filter" data-filter="Desktop" aria-pressed="false">Desktop</button><button class="filter" data-filter="Web" aria-pressed="false">Web</button><button class="filter" data-filter="Prototype" aria-pressed="false">Prototypes</button>
+      </div>
+      <div class="grid" id="project-grid">
+        <article class="card" data-name="Plyra media player libvlc" data-category="Android Desktop"><div class="cardtop"><span class="glyph">PL</span><span class="tag">MEDIA</span></div><h3>Plyra</h3><p>A minimal cross-platform media player project for local audio and video playback.</p><div class="cardfoot"><span>Android · Windows · Linux</span><a class="textlink" href="https://github.com/Aasimabdul/plyra">Source ↗</a></div></article>
+        <article class="card" data-name="Folia document reader pdf ebook offline" data-category="Android"><div class="cardtop"><span class="glyph">FO</span><span class="tag">READING</span></div><h3>Folia</h3><p>An offline Android document reader for PDFs, ebooks, office files, text, images and archives.</p><div class="cardfoot"><span>Android · Offline</span><a class="textlink" href="https://github.com/Aasimabdul/folia">Source ↗</a></div></article>
+        <article class="card" data-name="Lumora standby clock amoled themes" data-category="Android"><div class="cardtop"><span class="glyph">LU</span><span class="tag">PERSONALISATION</span></div><h3>Lumora</h3><p>A customisable standby clock with AMOLED-friendly themes and optional notification previews.</p><div class="cardfoot"><span>Android</span><a class="textlink" href="https://github.com/Aasimabdul/lumora">Source ↗</a></div></article>
+        <article class="card" data-name="Veyra browser geckoview" data-category="Android Desktop Prototype"><div class="cardtop"><span class="glyph">VE</span><span class="tag">BROWSER</span></div><h3>Veyra Browser</h3><p>An open-source browser prototype. Android uses GeckoView; desktop shells remain early-stage scaffolding.</p><div class="cardfoot"><span>Android preview · Desktop scaffold</span><a class="textlink" href="https://github.com/Aasimabdul/Veyra">Source ↗</a></div></article>
+        <article class="card" data-name="Nuvora online music discovery player" data-category="Android Desktop"><div class="cardtop"><span class="glyph">NU</span><span class="tag">MUSIC</span></div><h3>Nuvora</h3><p>An online music discovery and player project with Android and desktop work.</p><div class="cardfoot"><span>Android · Windows · Linux</span><a class="textlink" href="https://github.com/Aasimabdul/Nuvora">Source ↗</a></div></article>
+        <article class="card" data-name="MuPlayer offline local music equalizer playlists" data-category="Android"><div class="cardtop"><span class="glyph">MU</span><span class="tag">MUSIC</span></div><h3>MuPlayer</h3><p>A local music player focused on offline listening, library tools and playback controls.</p><div class="cardfoot"><span>Android · Offline</span><a class="textlink" href="https://github.com/Aasimabdul/Muplayer">Source ↗</a></div></article>
+        <article class="card" data-name="Nuvex VPN privacy wireguard" data-category="Android Prototype"><div class="cardtop"><span class="glyph">NX</span><span class="tag">PRIVACY</span></div><h3>Nuvex VPN</h3><p>A lightweight Android VPN interface prototype. Live VPN gateways are not yet implemented.</p><div class="cardfoot"><span>Android · Prototype</span><a class="textlink" href="https://github.com/Aasimabdul/Nuvex-VPN">Source ↗</a></div></article>
+        <article class="card" data-name="Fliq file converter rename offline pdf images" data-category="Android"><div class="cardtop"><span class="glyph">FQ</span><span class="tag">UTILITY</span></div><h3>Fliq</h3><p>An offline share-to-convert and rename utility for common image, PDF and office formats.</p><div class="cardfoot"><span>Android · Offline</span><a class="textlink" href="https://github.com/Aasimabdul/filq">Source ↗</a></div></article>
+        <article class="card" data-name="ZeroPad gamepad controller windows xinput" data-category="Android Desktop Prototype"><div class="cardtop"><span class="glyph">ZP</span><span class="tag">GAMING</span></div><h3>ZeroPad</h3><p>An Android touch controller with a Windows companion for virtual gamepad input; real-device compatibility needs testing.</p><div class="cardfoot"><span>Android · Windows</span><a class="textlink" href="https://github.com/Aasimabdul/Zeropad">Source ↗</a></div></article>
+        <article class="card" data-name="Beam media receiver DLNA UPnP casting" data-category="Android Desktop"><div class="cardtop"><span class="glyph">BE</span><span class="tag">CASTING</span></div><h3>Beam</h3><p>A local-network media receiver project for compatible DLNA/UPnP media workflows.</p><div class="cardfoot"><span>Android · Windows · Linux</span><a class="textlink" href="https://github.com/Aasimabdul/Beam">Source ↗</a></div></article>
+        <article class="card" data-name="ShareNest file sharing SMB FTP HTTP DLNA" data-category="Android Desktop"><div class="cardtop"><span class="glyph">SH</span><span class="tag">FILE SHARING</span></div><h3>ShareNest</h3><p>A local-network file-sharing project covering SMB, FTP, HTTP and DLNA/UPnP workflows.</p><div class="cardfoot"><span>Android · Windows · Linux</span><a class="textlink" href="https://github.com/Aasimabdul/Sharenest">Source ↗</a></div></article>
+        <article class="card" data-name="Castora video caster DLNA Google Cast" data-category="Android"><div class="cardtop"><span class="glyph">CA</span><span class="tag">CASTING</span></div><h3>Castora</h3><p>A sender-focused Android casting app for compatible DLNA and Google Cast receivers.</p><div class="cardfoot"><span>Android</span><a class="textlink" href="https://github.com/Aasimabdul/Castora">Source ↗</a></div></article>
+        <article class="card" data-name="RustPS2 Rps2 emulator systems programming" data-category="Android Prototype"><div class="cardtop"><span class="glyph">R2</span><span class="tag">RESEARCH</span></div><h3>RustPS2</h3><p>An experimental systems-programming project exploring early PS2-related CPU/interpreter concepts; not a playable emulator.</p><div class="cardfoot"><span>Research prototype</span><a class="textlink" href="https://github.com/Aasimabdul/Rps2">Source ↗</a></div></article>
+        <article class="card" data-name="NotesHub student notes sharing Flask Python" data-category="Web"><div class="cardtop"><span class="glyph">NH</span><span class="tag">EDUCATION</span></div><h3>NotesHub</h3><p>A Flask web-app prototype for student notes sharing and file uploads. Review security before deployment.</p><div class="cardfoot"><span>Python · Flask</span><a class="textlink" href="https://github.com/Aasimabdul/Noteshub">Source ↗</a></div></article>
+        <article class="card" data-name="LostFind lost found item sharing Flask" data-category="Web"><div class="cardtop"><span class="glyph">LF</span><span class="tag">COMMUNITY</span></div><h3>LostFind</h3><p>A Flask-based lost-and-found prototype for posting and browsing item reports.</p><div class="cardfoot"><span>Python · Flask</span><a class="textlink" href="https://github.com/Aasimabdul/Lostfind">Source ↗</a></div></article>
+        <article class="card" data-name="Smart City AI dashboard Leaflet Node Express" data-category="Web Prototype"><div class="cardtop"><span class="glyph">SC</span><span class="tag">DASHBOARD</span></div><h3>Smart City AI</h3><p>A Node.js city-infrastructure dashboard demo using illustrative and simulated data, not a live AI feed.</p><div class="cardfoot"><span>Node.js · Express</span><a class="textlink" href="https://github.com/Aasimabdul/smartcity-ai">Source ↗</a></div></article>
+      </div>
+      <p class="empty" id="empty">No matching projects. Try a different search or filter.</p>
+    </section>
+    <section class="principles" id="principles" aria-label="Development principles">
+      <div class="principle"><h3>Useful by default</h3><p>Features should solve a real problem without making everyday tasks harder.</p></div>
+      <div class="principle"><h3>Privacy-aware</h3><p>Offline-first where practical, with clear explanations when a network connection is needed.</p></div>
+      <div class="principle"><h3>Honest status</h3><p>Experimental features and limitations are labelled clearly. Check each repository for current release details.</p></div>
+    </section>
+    <section class="about" id="about"><div class="eyebrow">Behind the projects</div><h2>Built in public, improved with feedback.</h2><p>These repositories range from usable utilities to early experiments. The code, issues, build instructions and release notes live in each project repository. If you find a bug, please open an issue with steps to reproduce it and the device or operating system you tested on.</p><a class="btn" href="https://github.com/Aasimabdul">Browse all repositories ↗</a></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> Sim · Sim Builds</span><span>Made for useful software, not hype. · <a href="https://github.com/Aasimabdul">GitHub</a></span></footer>
+  <script>
+    const search = document.getElementById('search');
+    const cards = [...document.querySelectorAll('.card')];
+    const filters = [...document.querySelectorAll('.filter')];
+    const empty = document.getElementById('empty');
+    let active = 'all';
+    function render(){
+      const q = search.value.trim().toLowerCase();
+      let visible = 0;
+      for(const card of cards){
+        const matchesText = (card.dataset.name + ' ' + card.innerText).toLowerCase().includes(q);
+        const categories = card.dataset.category.split(' ');
+        const matchesFilter = active === 'all' || categories.includes(active);
+        card.hidden = !(matchesText && matchesFilter);
+        if(!card.hidden) visible++;
+      }
+      empty.style.display = visible ? 'none' : 'block';
+    }
+    search.addEventListener('input',render);
+    filters.forEach(button=>button.addEventListener('click',()=>{
+      active = button.dataset.filter;
+      filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+      render();
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
