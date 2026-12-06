@@ -1,43 +1,42 @@
-<h1 align="center">Hi, I'm Sim 👋</h1>
+# Hi, I'm Sim 👋
 
-<p align="center">
-  I build <b>small, fast, private Android apps</b> that run well on low-end phones.<br>
-  Offline first · low RAM · tiny APKs · no ads, no tracking.
-</p>
+I build small, practical apps and experiments focused on clean interfaces, privacy, and low resource use.
 
----
+**Explore my projects:** Android apps, desktop tools, local-network utilities, and early-stage research prototypes.
 
-## What I'm building
+## Featured projects
 
-| Project | What it is |
-|---|---|
-| 🌿 [**Folia**](https://github.com/Aasimabdul/folia) | Universal offline document reader for Android. Many formats in one app, MuPDF core, zero network permissions. |
-| 🌙 [**Lumora**](https://github.com/Aasimabdul/lumora) | *Your Night. Your Time.* A standby clock app with themes and notification previews. |
-| 🌐 [**Veyra**](https://github.com/Aasimabdul/Veyra) | Open-source browser project for Android, Windows and Linux (early preview). |
-| 🎧 [**Nuvora**](https://github.com/Aasimabdul/Nuvora) | Free, open-source online music player and discovery app, Kotlin + Jetpack Compose. |
-| 🎵 [**MuPlayer**](https://github.com/Aasimabdul/Muplayer) | Privacy-first local music player: Media3, equalizer, playlists, tag editing. |
-| 🛡️ [**Nuvex VPN**](https://github.com/Aasimabdul/Nuvex-VPN) | Lightweight, ad-free Android VPN project in Kotlin. |
-| 🔁 [**Fliq**](https://github.com/Aasimabdul/filq) | Share any file to Fliq and convert or rename it in one tap. Fully offline, about 250 KB. |
+| Project | Description | Status / platform |
+|---|---|---|
+| [**Plyra**](https://github.com/Aasimabdul/plyra) | Minimal media player using libVLC for local video and audio playback. | Android · Windows · Linux |
+| [**Folia**](https://github.com/Aasimabdul/folia) | Offline document reader for PDFs, ebooks, office files, text, images, and archives. | Android |
+| [**Lumora**](https://github.com/Aasimabdul/lumora) | Customisable standby clock with AMOLED-friendly themes and notification previews. | Android |
+| [**Veyra Browser**](https://github.com/Aasimabdul/Veyra) | Open-source browser prototype with an Android GeckoView client. | Android preview; desktop scaffold |
+| [**Nuvora**](https://github.com/Aasimabdul/Nuvora) | Online music discovery and player with source-aware playback support. | Android · Windows · Linux |
+| [**MuPlayer**](https://github.com/Aasimabdul/Muplayer) | Offline music player with playlists, equalizer, lyrics, and background controls. | Android |
+| [**Fliq**](https://github.com/Aasimabdul/filq) | Share-to-convert and rename utility for common document and image formats. | Android |
+| [**Nuvex VPN**](https://github.com/Aasimabdul/Nuvex-VPN) | Lightweight Android VPN interface prototype; live VPN gateways are not yet implemented. | Android prototype |
+| [**ZeroPad**](https://github.com/Aasimabdul/Zeropad) | Android touch controller paired with a Windows virtual-gamepad companion. | Android · Windows |
+| [**Beam**](https://github.com/Aasimabdul/Beam) | Local-network DLNA/UPnP media receiver for casting compatible media. | Android · Windows · Linux |
+| [**Castora**](https://github.com/Aasimabdul/Castora) | Sender-only Android app for discovering compatible DLNA and Google Cast receivers. | Android |
+| [**ShareNest**](https://github.com/Aasimabdul/Sharenest) | Local-network file sharing over SMB, FTP, HTTP, and DLNA/UPnP. | Android · Windows · Linux |
+| [**RustPS2**](https://github.com/Aasimabdul/Rps2) | Experimental Rust learning project exploring early PS2-related CPU/interpreter concepts. | Research prototype; not a playable emulator |
+| [**NotesHub**](https://github.com/Aasimabdul/Noteshub) | Flask-based student notes sharing and file upload prototype. | Web |
+| [**LostFind**](https://github.com/Aasimabdul/Lostfind) | Flask-based lost-and-found item posting prototype. | Web |
+| [**Smart City AI**](https://github.com/Aasimabdul/smartcity-ai) | Express dashboard prototype for city-infrastructure status and incident visualisation. | Node.js web demo |
+| [**Nuvora / MuPlayer experiments**](https://github.com/Aasimabdul/Nuvora) | Browse the repositories above for active music-player work and releases. | See individual repositories |
 
-## What I care about
+## Design and engineering priorities
 
-- **Low RAM, small size.** Plain framework APIs where they are enough, libraries only when they earn their weight.
-- **Privacy by default.** Offline wherever possible, no accounts, no analytics.
-- **Clean, minimal UI.** Dark navy and a single accent colour, nothing that doesn't need to be on screen.
-- **Shipping.** CI on every push, signed releases on tags.
+- Simple, accessible interfaces with clear controls.
+- Small downloads and careful resource use where practical.
+- Offline-first and privacy-conscious design when the feature allows it.
+- Honest status notes: prototypes, simulated data, and untested hardware paths should be clearly labelled.
 
-## Stack
+## Languages and tools
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+Kotlin · Jetpack Compose · Java · Rust · C++ · C#/.NET · Python · Node.js · GitHub Actions
 
-## Next up
+## Releases and feedback
 
-- 📡 A tiny local **cast receiver** (DLNA first) for low-end phones and TVs.
-- 🎮 A low-RAM GameCube emulator experiment in Rust + Kotlin.
-
-<!-- Add a way to reach you here, e.g. email or LinkedIn. -->
+Use each project's **Releases** page for published downloads and its **Issues** page to report reproducible bugs or suggest improvements. Build artifacts are not the same as a stable public release, and device-specific behaviour may still need testing.
