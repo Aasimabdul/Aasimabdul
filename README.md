@@ -24,7 +24,6 @@ I build small, practical apps and experiments focused on clean interfaces, priva
 | [**NotesHub**](https://github.com/Aasimabdul/Noteshub) | Flask-based student notes sharing and file upload prototype. | Web |
 | [**LostFind**](https://github.com/Aasimabdul/Lostfind) | Flask-based lost-and-found item posting prototype. | Web |
 | [**Smart City AI**](https://github.com/Aasimabdul/smartcity-ai) | Express dashboard prototype for city-infrastructure status and incident visualisation. | Node.js web demo |
-| [**Nuvora / MuPlayer experiments**](https://github.com/Aasimabdul/Nuvora) | Browse the repositories above for active music-player work and releases. | See individual repositories |
 
 ## Design and engineering priorities
 
