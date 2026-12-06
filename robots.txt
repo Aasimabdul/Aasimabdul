@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aasimabdul.github.io/sitemap.xml
+Sitemap: https://aasimabdul.github.io/Aasimabdul/sitemap.xml
